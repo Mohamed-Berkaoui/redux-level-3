@@ -1,0 +1,21 @@
+.dishs-container{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.form{
+  width: 50%;
+  margin: 50px auto;
+  background-color: antiquewhite;
+  padding: 30px;
+}
+
+.add-form{
+  display: grid;
+  gap: 30px;
+  width: 400px;
+  margin:50px auto;
+  background-color: antiquewhite;
+  padding: 30px;
+}
