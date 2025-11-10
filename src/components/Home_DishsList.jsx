@@ -2,7 +2,7 @@ import { useSelector } from "react-redux";
 import DishCard from "./DishCard";
 
 function Home_DishsList() {
-    const data=useSelector((state)=>state.dishs)
+    const data=useSelector((state)=>state.dishs) 
 
   return (
     <div className="border-2 border border-dark m-4 p-2 ">

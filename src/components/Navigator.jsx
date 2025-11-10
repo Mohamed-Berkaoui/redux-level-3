@@ -13,6 +13,8 @@ function Navigator() {
             <Link to="/">Home</Link>
             <Link to="/add-dish">add Dish</Link>
             <Link to="/add-cake">add Cake</Link>
+            <Link to="/order">Order</Link>
+
 
           </Nav>
         </Navbar.Collapse>

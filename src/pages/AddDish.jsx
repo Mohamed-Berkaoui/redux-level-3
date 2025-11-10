@@ -1,4 +1,5 @@
 import { useDispatch } from "react-redux";
+import { addDishActionCreator } from "../redux/dishs/action";
 
 function AddDish() {
   const dispatch = useDispatch();
@@ -12,7 +13,7 @@ function AddDish() {
       id: Math.floor(Math.random() * 200000),
     };
 
-    dispatch({ type: "ADDDISH", payload: newDish });
+    dispatch(addDishActionCreator(newDish));
   }
 
   return (
