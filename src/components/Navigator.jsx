@@ -14,6 +14,8 @@ function Navigator() {
             <Link to="/add-dish">add Dish</Link>
             <Link to="/add-cake">add Cake</Link>
             <Link to="/order">Order</Link>
+            <Link to="/orders">Orders</Link>
+
 
 
           </Nav>

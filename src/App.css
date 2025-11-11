@@ -19,3 +19,14 @@
   background-color: antiquewhite;
   padding: 30px;
 }
+
+.order-form{
+  width: 50%;
+  background-color: antiquewhite;
+padding: 30px;
+margin: 20px auto;
+}
+
+.w-1-2{
+width: 40%;
+}

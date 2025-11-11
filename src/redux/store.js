@@ -1,12 +1,17 @@
-import { createStore, combineReducers ,applyMiddleware} from "redux";
+import { createStore, combineReducers, applyMiddleware } from "redux";
 import dishReducer from "./dishs/reducer";
 import cakeReducer from "./cakes/reducer";
-import orderReducer from "./orders/reducer";
-import logger from 'redux-logger'
+import orderReducer from "./order/reducer";
+import logger from "redux-logger";
+import ordersReducer from "./orders/reducer";
 
-const rootReducer = combineReducers({ dishs: dishReducer, 
-    cakes: cakeReducer,order:orderReducer });
+const rootReducer = combineReducers({
+  dishs: dishReducer,
+  cakes: cakeReducer,
+  order: orderReducer,
+  orders: ordersReducer,
+});
 
-const store = createStore(rootReducer,applyMiddleware(logger));
+const store = createStore(rootReducer, applyMiddleware(logger));
 
 export default store;

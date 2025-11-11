@@ -12,14 +12,14 @@ function cakeReducer(state = initVal, action) {
       return state.map((cake) =>
         cake.id == action.payload.id
           ? cake.quantity > 0
-            ? { ...cake, quantity: cake.quantity - 1 }
+            ? { ...cake, quantity: cake.quantity - action.value }
             : cake
           : cake
       );
     case INCCAKEQUANTITY:
       return state.map((cake) =>
         cake.id == action.payload.id
-          ? { ...cake, quantity: cake.quantity + action.value }
+          ? { ...cake, quantity: cake.quantity + action.value}
           : cake
       );
     

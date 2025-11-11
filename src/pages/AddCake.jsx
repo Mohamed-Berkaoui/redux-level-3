@@ -9,7 +9,7 @@ function AddCake() {
       name: event.target.name.value,
       flavor: event.target.flavor.value,
       price: event.target.price.value,
-      quantity: event.target.quantity.value,
+      quantity: +event.target.quantity.value,
       id: Math.floor(Math.random() * 200000),
     };
 

@@ -12,7 +12,7 @@ function dishReducer(state = initVal, action) {
       return state.map((dish) =>
         dish.id == action.payload.id
           ? dish.quantity > 0
-            ? { ...dish, quantity: dish.quantity - 1 }
+            ? { ...dish, quantity: dish.quantity - action.value }
             : dish
           : dish
       );

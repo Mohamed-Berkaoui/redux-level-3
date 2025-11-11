@@ -2,7 +2,7 @@ import React from 'react'
 import { Button, Card } from 'react-bootstrap'
 import { useDispatch } from 'react-redux'
 import { IncCakeQtyActionCreator } from '../redux/cakes/action'
-import { addCakeToOrderActionCreator } from '../redux/orders/action'
+import { addCakeToOrderActionCreator } from '../redux/order/action'
 import { toast } from 'react-toastify'
 
 function CakeCard({cake}) {
@@ -23,6 +23,7 @@ const dispatch=useDispatch()
         <Card.Text>quantity: {cake.quantity}</Card.Text>
 
         <Button variant="primary" onClick={()=>{
+          
           dispatch(addCakeToOrderActionCreator(cake))
           toast.success('cake added to order')
         }}>add to order</Button>

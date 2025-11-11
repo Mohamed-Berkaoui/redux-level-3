@@ -9,7 +9,7 @@ function AddDish() {
     const newDish = {
       name: event.target.name.value,
       price: event.target.price.value,
-      quantity: event.target.quantity.value,
+      quantity: +event.target.quantity.value,
       id: Math.floor(Math.random() * 200000),
     };
 

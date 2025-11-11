@@ -1,7 +1,7 @@
 import { Button, Card } from "react-bootstrap";
 import { useDispatch } from "react-redux";
 import { IncDishQtyActionCreator} from "../redux/dishs/action";
-import { ADDDISHTOORDER, addDishToOrderActionCreator } from "../redux/orders/action";
+import { ADDDISHTOORDER, addDishToOrderActionCreator } from "../redux/order/action";
 import { toast } from "react-toastify";
 
 function DishCard({ dish }) {

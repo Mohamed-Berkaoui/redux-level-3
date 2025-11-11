@@ -1,45 +1,25 @@
-import { ADDCAKETOORDER, ADDDISHTOORDER, REMOVECAKEFROMORDER, REMOVEDISHFROMORDER } from "./action";
+import { ADDNEWORDER, UPDATEORDERSTATUS } from "./type";
 
-function orderReducer(state = { dishs: [], cakes: [] }, action) {
+const initVal = [];
+
+function ordersReducer(state = initVal, action) {
   switch (action.type) {
-    case ADDDISHTOORDER: {
-      return {
+    case ADDNEWORDER:
+      return [
         ...state,
-        dishs: !state.dishs.find((item) => action.payload.id == item.dish.id)
-          ? [...state.dishs,{ dish: action.payload, qty: 1 }]
-          : state.dishs.map((item) =>
-              item.dish.id == action.payload.id
-                ? { ...item, qty: item.qty + 1 }
-                : item
-            ),
-      };
-    }
-    case REMOVEDISHFROMORDER: {
-      return {
-        ...state,
-        dishs: state.dishs.map((item) => item.dish.id != action.payload.id),
-      };
-    }
-    case ADDCAKETOORDER: {
-      return {
-        ...state,
-        cakes: !state.cakes.find((item) => action.payload.id == item.cake.id)
-          ? [...state.cakes,{ cake: action.payload, qty: 1 }]
-          : state.cakes.map((item) =>
-              item.cake.id == action.payload.id
-                ? { ...item, qty: item.qty + 1 }
-                : item
-            ),
-      };
-    }
-    case REMOVECAKEFROMORDER: {
-      return {
-        ...state,
-        dishs: state.cakes.map((item) => item.cake.id != action.payload.id),
-      };
-    }
+        {
+          ...action.payload,
+          id: Math.floor(Math.random() * 100000),
+          isDone: false,
+        },
+      ];
+    case UPDATEORDERSTATUS:
+      return state.map((item) =>
+        item.id == action.payload.id ? { ...item, isDone: true } : item
+      );
   }
 
   return state;
 }
-export default orderReducer
+
+export default ordersReducer

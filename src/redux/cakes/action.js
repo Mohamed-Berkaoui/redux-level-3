@@ -4,8 +4,8 @@ export function addCakeActionCreator(param){
     return{ type: ADDCAKE, payload: param }
 }
 
-export function decCakeQtyActionCreator(param){
-    return{ type: DECCAKEQUANTITY, payload: param }
+export function decCakeQtyActionCreator(param,qty){
+    return{ type: DECCAKEQUANTITY, payload: param,value:qty }
 }
 
 export function IncCakeQtyActionCreator(param,qty){

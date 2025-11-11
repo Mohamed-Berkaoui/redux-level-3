@@ -4,8 +4,8 @@ export function addDishActionCreator(param){
     return{ type: ADDDISH, payload: param }
 }
 
-export function decDishQtyActionCreator(param){
-    return{ type: DECDISHQUANTITY, payload: param }
+export function decDishQtyActionCreator(param,qty){
+    return{ type: DECDISHQUANTITY, payload: param,value:qty }
 }
 
 export function IncDishQtyActionCreator(param,qty){

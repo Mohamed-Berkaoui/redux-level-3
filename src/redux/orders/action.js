@@ -1,13 +1,9 @@
-export const ADDDISHTOORDER="ADDDISHTOORDER"
-export const REMOVEDISHFROMORDER="REMOVEDISHFROMORDER"
+import { ADDNEWORDER, UPDATEORDERSTATUS } from "./type";
 
-export const ADDCAKETOORDER="ADDCAKETOORDER"
-export const REMOVECAKEFROMORDER="REMOVECAKEFROMORDER"
-
-
-export function addDishToOrderActionCreator(param){
-    return {type:ADDDISHTOORDER,payload:param}
+export function AddNewOrderActionCreator(param){
+    return {type:ADDNEWORDER,payload:param}
 }
-export function addCakeToOrderActionCreator(param){
-    return {type:ADDCAKETOORDER,payload:param}
+
+export function UpdateOrderStatusActionCreator(param){
+    return {type:UPDATEORDERSTATUS,payload:param}
 }
